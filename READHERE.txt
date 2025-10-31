@@ -1,1 +1,27 @@
-THIS IS FOR EXPERIMENTAL PURPOSES, ANYTHING THAT HAPPENS TO YOUR SYSTEM IS NOT OUR FAULT, AND YOU PROCEED AT YOUR OWN RISK.
+⚠️ Extended Liability and Risk Disclaimer
+This full statement is intended to inform you, the user, that the software, instructions, or process (collectively referred to as "the experiment") you are about to engage with is provided solely for experimental, research, or informational purposes. It has not been rigorously tested, vetted, or certified for stability, safety, or reliability in any environment, especially production or mission-critical systems.
+
+Acknowledgment of Risk
+By proceeding, you explicitly acknowledge and agree to the following terms:
+
+YOU PROCEED AT YOUR OWN SOLE RISK. You are entirely responsible for determining the appropriateness of using this experiment and for the results obtained from its use.
+
+WARRANTY DISCLAIMER: THE EXPERIMENT IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. We specifically disclaim all warranties and conditions, whether express or implied.
+
+Exclusion of Liability
+THIS IS FOR EXPERIMENTAL PURPOSES, ANYTHING THAT HAPPENS TO YOUR SYSTEM IS NOT OUR FAULT, AND WE ACCEPT NO LIABILITY WHATSOEVER.
+
+In no event shall the creators, contributors, partners, or affiliates be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the experiment or the use or other dealings in the experiment. This includes, but is not limited to:
+
+System Failure or Instability: Any hardware malfunction, operating system corruption, data loss, security breaches, or unexpected behavior.
+
+Data Loss: Loss, alteration, or corruption of data, programs, or information stored on your system.
+
+Financial Loss: Any costs, expenditures, or lost profits that may arise from the use of or inability to use the experiment.
+
+Indirect Damages: Any indirect, incidental, special, exemplary, or consequential damages.
+
+User Responsibility
+We strongly recommend that you only run this experiment on a virtual machine (VM), a sandbox environment, or a system dedicated solely for testing which contains no critical data. DO NOT use this experiment on any computer or network that handles important files, sensitive information, or critical functions. Ensure a full and verified backup of your system is created before commencing any activities related to this experiment.
+
+YOUR DECISION TO CONTINUE SERVES AS YOUR COMPLETE AND UNCONDITIONAL AGREEMENT TO THESE TERMS.
